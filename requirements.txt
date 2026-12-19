@@ -2,7 +2,6 @@
 react: ^18.x
 react-dom: ^18.x
 
-
 #2. Build Tool
 vite: ^5.x
 @vitejs/plugin-react: ^4.x
